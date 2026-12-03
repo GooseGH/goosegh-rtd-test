@@ -22,4 +22,4 @@ Contents
    api
 
 
-这是 develop 自动更新测试
+这是 develop 的第二次自动更新测试（latest 已停用）。

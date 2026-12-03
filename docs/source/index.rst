@@ -20,3 +20,5 @@ Contents
 
    usage
    api
+
+这是 main 分支的自动更新测试（latest 已停用）。
